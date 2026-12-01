@@ -1,9 +1,10 @@
-package com.example.myapplication
+package com.example.kt01_2229
 
 import android.os.Bundle
 import android.widget.Button
 import android.widget.EditText
 import android.widget.TextView
+import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
@@ -99,5 +100,25 @@ class MainActivity : AppCompatActivity() {
         val tienGoc = dinhDangTien_2229(tinhTienGoc_2229(don.soLuong_2229))
         txtDangChon.text =
             "Đang chọn: ${don.maDon_2229} · ${don.tenKhach_2229} (${don.tenVietTat_2229}) · ${don.soLuong_2229} ly · ${don.nhomPhanLoai_2229} · $tienGoc"
+
+        hienThiDialogChiTiet_2229(don)
+    }
+
+    private fun hienThiDialogChiTiet_2229(don: DonHang) {
+        val tienGoc = dinhDangTien_2229(tinhTienGoc_2229(don.soLuong_2229))
+        val noiDung = """
+            Mã đơn: ${don.maDon_2229}
+            Tên đầy đủ: ${don.tenKhach_2229}
+            Tên viết tắt: ${don.tenVietTat_2229}
+            Số lượng ban đầu: ${don.soLuong_2229} ly
+            Nhóm phân loại: ${don.nhomPhanLoai_2229}
+            Tiền gốc: $tienGoc
+        """.trimIndent()
+
+        AlertDialog.Builder(this)
+            .setTitle("Chi tiết đơn hàng ${don.maDon_2229}")
+            .setMessage(noiDung)
+            .setPositiveButton("Đóng", null)
+            .show()
     }
 }
