@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/edtMaQuay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:drawable/edit_text"
+        android:hint="Ma Quay cuoi"
+        android:inputType="textCapCharacters"
+        android:textstyle="bold"/>
+    <EditText
+        android:id="@+id/edtTenKhach"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="Ten Khach Hang"
+        android:inputType="textPersonName"/>
+    <EditText
+        android:id="@+id/edtSoLuong"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layou_maginTop="8dp"
+        android:hint="So Ly"
+        android:inputType="number"/>
+    <Button
+        android:id="@+id/btnThem"
+        android:layout_width="match_parent"
+        android:layout_heght="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="Them don"/>
+    <TextView
+        android:id="@+id/txtDangChon"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:background="#F1F5F9"
+        android:padding="10dp"
+        android:text="Dang Chon: Chua Chon don nao"
+        android:textColor="#0F172A"
+        android:textStyle="bold"/>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvDon"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="10dp"
+        android:layout_weight="1"/>
+
+</LinearLayout>
